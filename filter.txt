@@ -1,10 +1,29 @@
-||youtube.com/shorts/$document
-||youtube.com/shorts/*$document
-! YouTube Shorts bloklash
-www.youtube.com##ytd-reel-shelf-renderer
-www.youtube.com##ytd-rich-shelf-renderer:has(a[href^="/shorts/"])
-www.youtube.com##ytd-reel-video-renderer
-www.youtube.com##ytd-guide-entry-renderer a[title="Shorts"]
-www.youtube.com##ytd-mini-guide-entry-renderer a[title="Shorts"]
-www.youtube.com##ytd-browse[page-subtype="shorts"]
-www.youtube.com##ytd-shorts
+
+! YouTube Shorts Blocker for uBlock Origin MV3
+! Hide Shorts shelf, cards, menu and tabs
+
+! Shorts shelves
+youtube.com##ytd-reel-shelf-renderer
+youtube.com##ytd-rich-section-renderer:has([is-shorts])
+youtube.com##ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts])
+youtube.com##grid-shelf-view-model:has(ytm-shorts-lockup-view-model)
+
+! Shorts videos in search results
+youtube.com##ytd-video-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-video-renderer:has([overlay-style="SHORTS"])
+youtube.com##ytd-rich-item-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-grid-video-renderer:has(a[href^="/shorts/"])
+
+! Shorts in sidebar and recommendations
+youtube.com##ytd-compact-video-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-compact-autoplay-renderer:has(a[href^="/shorts/"])
+
+! Shorts menu
+youtube.com##ytd-guide-entry-renderer:has(a[title="Shorts"])
+youtube.com##ytd-mini-guide-entry-renderer[aria-label="Shorts"]
+
+! Shorts channel tab
+youtube.com##[tab-title="Shorts"]
+
+! Shorts chip in search filters
+youtube.com##yt-chip-cloud-chip-renderer:has-text(Shorts)
