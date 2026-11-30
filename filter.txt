@@ -1,2 +1,10 @@
 ||youtube.com/shorts/$document
 ||youtube.com/shorts/*$document
+! YouTube Shorts bloklash
+www.youtube.com##ytd-reel-shelf-renderer
+www.youtube.com##ytd-rich-shelf-renderer:has(a[href^="/shorts/"])
+www.youtube.com##ytd-reel-video-renderer
+www.youtube.com##ytd-guide-entry-renderer a[title="Shorts"]
+www.youtube.com##ytd-mini-guide-entry-renderer a[title="Shorts"]
+www.youtube.com##ytd-browse[page-subtype="shorts"]
+www.youtube.com##ytd-shorts
