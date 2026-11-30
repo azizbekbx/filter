@@ -1,0 +1,2 @@
+||youtube.com/shorts/$document
+||youtube.com/shorts/*$document
