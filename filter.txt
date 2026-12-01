@@ -1,13 +1,27 @@
-||youtube.com/shorts/$document
-||m.youtube.com/shorts/$document
-||youtu.be/shorts/$document
+! === YOUTUBE SHORTS (Bosh sahifa va ichki tugmalarni yashirish) ===
+||youtube.com/shorts/
+||m.youtube.com/shorts/
+||youtu.be/shorts/
 
-! === YANDEX GAMES (Barcha hududlar) ===
-||yandex.uz/games$document
-||yandex.ru/games$document
-||yandex.com/games$document
-||yandex.kz/games$document
-||yandex.by/games$document
-||yandex.com.tr/games$document
-||ya.ru/games$document
-||playhop.com^$document
+! Chap menyudagi Shorts tugmasi (Desktop va mobil)
+youtube.com##ytd-guide-entry-renderer:has(a[title="Shorts"])
+youtube.com##ytd-mini-guide-entry-renderer:has(a[title="Shorts"])
+m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
+
+! Bosh sahifa va qidiruvdagi Shorts lentalari
+youtube.com##ytd-reel-shelf-renderer
+youtube.com##ytd-rich-shelf-renderer[is-shorts]
+youtube.com##ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts])
+youtube.com##grid-shelf-view-model:has(ytm-shorts-lockup-view-model)
+m.youtube.com##ytm-reel-shelf-renderer
+m.youtube.com##ytm-rich-section-renderer:has(ytm-reel-shelf-renderer)
+
+! Shorts videolariga olib boruvchi har qanday havola va kartochkalar
+youtube.com##ytd-video-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-rich-item-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-grid-video-renderer:has(a[href^="/shorts/"])
+youtube.com##ytd-compact-video-renderer:has(a[href^="/shorts/"])
+
+! Tasodifan ochilib qolsa Shorts pleyerini bloklash
+youtube.com##ytd-shorts
+m.youtube.com##ytm-shorts
