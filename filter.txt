@@ -1,7 +1,3 @@
-! Title: YouTube Shorts va Yandex Games Bloklash
-! Description: YouTube Shorts sahifalari va Yandex o'yinlarini ochilmaydigan qiladi
-
-! === YOUTUBE SHORTS ===
 ||youtube.com/shorts/$document
 ||m.youtube.com/shorts/$document
 ||youtu.be/shorts/$document
