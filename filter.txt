@@ -25,3 +25,28 @@ youtube.com##ytd-compact-video-renderer:has(a[href^="/shorts/"])
 ! Tasodifan ochilib qolsa Shorts pleyerini bloklash
 youtube.com##ytd-shorts
 m.youtube.com##ytm-shorts
+
+action:
+  type: block
+condition:
+  urlFilter: ||youtube.com/shorts/
+
+action:
+  type: block
+condition:
+  urlFilter: ||m.youtube.com/shorts/
+
+action:
+  type: block
+condition:
+  urlFilter: ||yandex.ru/games/
+
+action:
+  type: block
+condition:
+  urlFilter: ||yandex.uz/games/
+
+action:
+  type: block
+condition:
+  urlFilter: ||yandex.kz/games/
