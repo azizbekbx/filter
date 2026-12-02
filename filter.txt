@@ -50,3 +50,11 @@ action:
   type: block
 condition:
   urlFilter: ||yandex.kz/games/
+
+action:
+  type: block
+condition:
+  urlFilter: ||sites.google.com/site/populardoodlegames/
+
+www.google.com##.bmEi1c
+www.google.com##.dG2XIf
