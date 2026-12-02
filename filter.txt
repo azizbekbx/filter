@@ -58,3 +58,8 @@ condition:
 
 www.google.com##.bmEi1c
 www.google.com##.dG2XIf
+
+action:
+  type: block
+condition:
+  urlFilter: ||play.google.com
